@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="jumbotron bg-light p-4 rounded">
+        <h2 class="display-4">Результаты отбора</h2>
+        <h3>Претендент: <strong>{{ nickname }}</strong></h3>
+        <hr class="my-4">
+        <h4>Этап отбора: <span class="badge badge-info">{{ level }}</span></h4>
+        <h5>Текущий рейтинг: <span class="badge badge-success">{{ rating }}</span></h5>
+    </div>
+{% endblock %}

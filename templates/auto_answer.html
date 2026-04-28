@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Автоматический ответ</h2>
+    <div class="alert alert-info">
+        <p>Ваша анкета успешно принята базой данных миссии!</p>
+    </div>
+    <div class="border p-4 rounded">
+        <p><b>Фамилия:</b> {{ surname }}</p>
+        <p><b>Имя:</b> {{ name }}</p>
+        <p><b>Образование:</b> {{ education }}</p>
+        <p><b>Профессия:</b> {{ profession }}</p>
+        <p><b>Пол:</b> {{ sex }}</p>
+        <p><b>Мотивация:</b> {{ motivation }}</p>
+        <p><b>Готовность остаться:</b> {{ ready }}</p>
+    </div>
+{% endblock %}

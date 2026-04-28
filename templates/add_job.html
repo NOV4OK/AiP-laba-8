@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h3>Добавление работы</h3>
+        <form method="POST">
+            <div class="form-group">
+                <label>Название работы</label>
+                <input type="text" name="job" class="form-control" placeholder="Очистка солнечных панелей" required>
+            </div>
+            <div class="form-group">
+                <label>Объем работы (в часах)</label>
+                <input type="number" name="size" class="form-control" placeholder="10" required>
+            </div>
+            <div class="form-group">
+                <label>Список участников</label>
+                <input type="text" name="collab" class="form-control" placeholder="Mark Watney, Beth Johanssen">
+            </div>
+            <button type="submit" class="btn btn-success">Добавить</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
